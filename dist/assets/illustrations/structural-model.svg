@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" fill="none" role="img" aria-label="Conceptual structural model illustration showing columns, beams, floor slabs and foundation plane">
+  <rect width="800" height="640" fill="#F8FAFC"/>
+  <g stroke="#CAD8E6" stroke-width="1" opacity="0.65">
+    <path d="M0 80H800M0 160H800M0 240H800M0 320H800M0 400H800M0 480H800M0 560H800"/>
+    <path d="M80 0V640M160 0V640M240 0V640M320 0V640M400 0V640M480 0V640M560 0V640M640 0V640M720 0V640"/>
+  </g>
+  <!-- Foundation Ground Plane -->
+  <polygon points="110,490 400,585 690,490 400,395" fill="#E8F0FC" stroke="#10243A" stroke-width="2"/>
+  <polygon points="110,490 400,585 400,602 110,507" fill="#D4DEE8" stroke="#10243A" stroke-width="1.5"/>
+  <polygon points="690,490 400,585 400,602 690,507" fill="#CAD8E6" stroke="#10243A" stroke-width="1.5"/>
+  <!-- Ground Floor Slab -->
+  <polygon points="160,445 400,525 640,445 400,365" fill="#FFFFFF" stroke="#10243A" stroke-width="2"/>
+  <!-- Level 1 Slab -->
+  <polygon points="160,340 400,420 640,340 400,260" fill="#FFFFFF" fill-opacity="0.92" stroke="#2457F5" stroke-width="2"/>
+  <!-- Level 2 Slab -->
+  <polygon points="160,235 400,315 640,235 400,155" fill="#FFFFFF" fill-opacity="0.9" stroke="#2457F5" stroke-width="2"/>
+  <!-- Roof Slab -->
+  <polygon points="160,130 400,210 640,130 400,50" fill="#E8F0FC" fill-opacity="0.9" stroke="#10243A" stroke-width="2"/>
+  <!-- Columns -->
+  <g stroke="#10243A" stroke-width="3" stroke-linecap="round">
+    <line x1="160" y1="130" x2="160" y2="490"/>
+    <line x1="280" y1="170" x2="280" y2="530"/>
+    <line x1="400" y1="210" x2="400" y2="565"/>
+    <line x1="520" y1="170" x2="520" y2="530"/>
+    <line x1="640" y1="130" x2="640" y2="490"/>
+    <line x1="400" y1="50" x2="400" y2="365" stroke-dasharray="6 5" stroke="#586779" stroke-width="1.75"/>
+    <line x1="280" y1="90" x2="280" y2="405" stroke-dasharray="6 5" stroke="#586779" stroke-width="1.75"/>
+    <line x1="520" y1="90" x2="520" y2="405" stroke-dasharray="6 5" stroke="#586779" stroke-width="1.75"/>
+  </g>
+  <!-- Foundation Footing Nodes -->
+  <g fill="#C96B37" stroke="#10243A" stroke-width="1.5">
+    <rect x="150" y="482" width="20" height="14" rx="2"/>
+    <rect x="270" y="522" width="20" height="14" rx="2"/>
+    <rect x="390" y="558" width="20" height="14" rx="2"/>
+    <rect x="510" y="522" width="20" height="14" rx="2"/>
+    <rect x="630" y="482" width="20" height="14" rx="2"/>
+  </g>
+  <!-- Architectural Envelope Dashed Wireframe -->
+  <polygon points="145,118 400,32 655,118 655,460 400,545 145,460" stroke="#42C4E5" stroke-width="1.5" stroke-dasharray="8 6" fill="none"/>
+  <text x="40" y="616" fill="#586779" font-family="monospace" font-size="13">CONCEPTUAL STRUCTURAL MODEL — NOT FOR CONSTRUCTION</text>
+</svg>

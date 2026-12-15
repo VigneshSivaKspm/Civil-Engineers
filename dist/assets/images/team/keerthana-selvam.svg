@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" fill="none" role="img" aria-label="Illustrative editorial portrait graphic for fictional consultant Keerthana Selvam">
+  <rect width="400" height="480" fill="#E8F0FC"/>
+  <g stroke="#CAD8E6" stroke-width="1" opacity="0.6">
+    <path d="M0 80H400M0 160H400M0 240H400M0 320H400M0 400H400"/>
+    <path d="M80 0V480M160 0V480M240 0V480M320 0V480"/>
+  </g>
+  <rect x="24" y="24" width="352" height="432" stroke="#28785D" stroke-opacity="0.3" stroke-width="1.5"/>
+  <circle cx="200" cy="172" r="56" fill="#28785D"/>
+  <path d="M96 410 C96 312 142 268 200 268 C258 268 304 312 304 410" fill="#10243A"/>
+  <path d="M174 268 L200 328 L226 268" fill="#FFFFFF"/>
+  <text x="200" y="182" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="30" font-weight="600">KS</text>
+  <text x="38" y="54" fill="#586779" font-family="monospace" font-size="12">PR-04 // FICTIONAL ROLE</text>
+  <text x="38" y="442" fill="#586779" font-family="monospace" font-size="11">ILLUSTRATIVE PROFILE GRAPHIC</text>
+</svg>

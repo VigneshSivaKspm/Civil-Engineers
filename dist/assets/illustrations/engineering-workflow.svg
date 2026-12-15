@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" fill="none" role="img" aria-label="Conceptual engineering consultancy workflow diagram">
+  <rect width="800" height="320" fill="#F8FAFC"/>
+  <path d="M70 100 H720 C750 100 750 220 720 220 H80" stroke="#2457F5" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <g fill="#FFFFFF" stroke="#10243A" stroke-width="2">
+    <circle cx="90" cy="100" r="18"/>
+    <circle cx="290" cy="100" r="18"/>
+    <circle cx="490" cy="100" r="18"/>
+    <circle cx="690" cy="100" r="18"/>
+    <circle cx="690" cy="220" r="18"/>
+    <circle cx="490" cy="220" r="18"/>
+    <circle cx="290" cy="220" r="18"/>
+    <circle cx="90" cy="220" r="18"/>
+  </g>
+</svg>

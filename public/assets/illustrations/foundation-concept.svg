@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Conceptual foundation cross-section illustration showing load transfer to soil">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <g stroke="#CAD8E6" stroke-width="1" opacity="0.55">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800M0 500H800"/>
+    <path d="M100 0V600M200 0V600M300 0V600M400 0V600M500 0V600M600 0V600M700 0V600"/>
+  </g>
+  <!-- Soil Layers -->
+  <rect x="40" y="250" width="720" height="90" fill="#E9E4DC"/>
+  <rect x="40" y="340" width="720" height="110" fill="#DDD3C5"/>
+  <rect x="40" y="450" width="720" height="100" fill="#C9BEB0"/>
+  <!-- Ground Line -->
+  <line x1="40" y1="250" x2="760" y2="250" stroke="#10243A" stroke-width="2.5"/>
+  <!-- Superstructure Columns -->
+  <rect x="195" y="70" width="34" height="270" fill="#FFFFFF" stroke="#10243A" stroke-width="2.2"/>
+  <rect x="383" y="70" width="34" height="270" fill="#FFFFFF" stroke="#10243A" stroke-width="2.2"/>
+  <rect x="571" y="70" width="34" height="270" fill="#FFFFFF" stroke="#10243A" stroke-width="2.2"/>
+  <!-- Plinth Beam -->
+  <rect x="170" y="220" width="460" height="26" fill="#E8F0FC" stroke="#2457F5" stroke-width="2"/>
+  <!-- Conceptual Pad Footings -->
+  <polygon points="150,340 274,340 288,378 136,378" fill="#FFFFFF" stroke="#C96B37" stroke-width="2.5"/>
+  <polygon points="338,340 462,340 476,378 324,378" fill="#FFFFFF" stroke="#C96B37" stroke-width="2.5"/>
+  <polygon points="526,340 650,340 664,378 512,378" fill="#FFFFFF" stroke="#C96B37" stroke-width="2.5"/>
+  <!-- Conceptual Load Dispersion Arrows -->
+  <g stroke="#2457F5" stroke-width="2" stroke-linecap="round">
+    <line x1="212" y1="95" x2="212" y2="195"/>
+    <polyline points="205,187 212,197 219,187"/>
+    <line x1="400" y1="95" x2="400" y2="195"/>
+    <polyline points="393,187 400,197 407,187"/>
+    <line x1="588" y1="95" x2="588" y2="195"/>
+    <polyline points="581,187 588,197 595,187"/>
+  </g>
+  <!-- Water Table Dashed Line -->
+  <line x1="40" y1="420" x2="760" y2="420" stroke="#42C4E5" stroke-width="2" stroke-dasharray="10 6"/>
+  <text x="58" y="240" fill="#10243A" font-family="monospace" font-size="13">GROUND SURFACE REFERENCE</text>
+  <text x="58" y="410" fill="#0E6D87" font-family="monospace" font-size="12">INDICATIVE WATER TABLE LINE (CONCEPTUAL)</text>
+  <text x="58" y="578" fill="#586779" font-family="monospace" font-size="12">CONCEPTUAL FOUNDATION DIAGRAM — NOT FOR DESIGN OR CONSTRUCTION</text>
+</svg>

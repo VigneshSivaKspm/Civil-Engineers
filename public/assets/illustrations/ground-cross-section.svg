@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" fill="none" role="img" aria-label="Conceptual geotechnical ground cross-section illustration">
+  <rect width="800" height="580" fill="#F8FAFC"/>
+  <rect x="40" y="210" width="720" height="75" fill="#ECE6DC"/>
+  <rect x="40" y="285" width="720" height="95" fill="#DFD4C4"/>
+  <rect x="40" y="380" width="720" height="95" fill="#CBC0B2"/>
+  <rect x="40" y="475" width="720" height="65" fill="#B6ADA3"/>
+  <!-- Building Outline -->
+  <rect x="240" y="75" width="320" height="135" fill="#E8F0FC" stroke="#10243A" stroke-width="2"/>
+  <line x1="240" y1="120" x2="560" y2="120" stroke="#2457F5" stroke-width="1.5"/>
+  <line x1="240" y1="165" x2="560" y2="165" stroke="#2457F5" stroke-width="1.5"/>
+  <!-- Borehole Investigation Shafts -->
+  <line x1="150" y1="185" x2="150" y2="515" stroke="#C96B37" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <circle cx="150" cy="210" r="5" fill="#C96B37"/>
+  <line x1="650" y1="185" x2="650" y2="515" stroke="#C96B37" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <circle cx="650" cy="210" r="5" fill="#C96B37"/>
+  <!-- Foundation Elements -->
+  <rect x="275" y="210" width="22" height="110" fill="#FFFFFF" stroke="#10243A" stroke-width="2"/>
+  <rect x="255" y="320" width="62" height="20" fill="#FFFFFF" stroke="#10243A" stroke-width="2"/>
+  <rect x="503" y="210" width="22" height="110" fill="#FFFFFF" stroke="#10243A" stroke-width="2"/>
+  <rect x="483" y="320" width="62" height="20" fill="#FFFFFF" stroke="#10243A" stroke-width="2"/>
+  <!-- Groundwater Level -->
+  <line x1="40" y1="395" x2="760" y2="395" stroke="#42C4E5" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="64" y="176" fill="#C96B37" font-family="monospace" font-size="12">BH-01 INVESTIGATION PT</text>
+  <text x="548" y="176" fill="#C96B37" font-family="monospace" font-size="12">BH-02 INVESTIGATION PT</text>
+  <text x="58" y="562" fill="#586779" font-family="monospace" font-size="12">CONCEPTUAL GROUND ILLUSTRATION ONLY</text>
+</svg>

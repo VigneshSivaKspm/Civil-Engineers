@@ -1,0 +1,80 @@
+/* Blueprint Intelligence Grid & Drafting Patterns */
+
+.bg-blueprint-grid {
+  background-color: var(--drafting-white);
+  background-image:
+    linear-gradient(to right, rgba(202, 216, 230, 0.42) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(202, 216, 230, 0.42) 1px, transparent 1px),
+    linear-gradient(to right, rgba(202, 216, 230, 0.18) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(202, 216, 230, 0.18) 1px, transparent 1px);
+  background-size: 96px 96px, 96px 96px, 24px 24px, 24px 24px;
+}
+
+.bg-blueprint-dark {
+  background-color: var(--deep-blueprint);
+  background-image:
+    linear-gradient(to right, rgba(66, 196, 229, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(66, 196, 229, 0.07) 1px, transparent 1px),
+    linear-gradient(to right, rgba(66, 196, 229, 0.028) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(66, 196, 229, 0.028) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+}
+
+.bg-blueprint-navy {
+  background-color: var(--eng-navy);
+  background-image:
+    linear-gradient(to right, rgba(202, 216, 230, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(202, 216, 230, 0.055) 1px, transparent 1px);
+  background-size: 80px 80px;
+}
+
+.bg-blueprint-pale-grid {
+  background-color: var(--blueprint-pale);
+  background-image:
+    linear-gradient(to right, rgba(36, 87, 245, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(36, 87, 245, 0.07) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Technical Corner Registration Marks */
+.tech-frame {
+  position: relative;
+  border: 1px solid var(--technical-border);
+}
+
+.tech-crosshair {
+  position: relative;
+}
+
+.tech-crosshair::before,
+.tech-crosshair::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+}
+
+.tech-divider-h {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    var(--technical-border) 0%,
+    var(--grid-line) 60%,
+    transparent 100%
+  );
+}
+
+/* Watermark stamp for technical deliverable previews */
+.demo-watermark-diagonal {
+  position: relative;
+  overflow: hidden;
+}
+
+.demo-watermark-stamp {
+  font-family: var(--font-mono);
+  letter-spacing: 0.14em;
+  color: rgba(201, 107, 55, 0.24);
+  border: 1.5px dashed rgba(201, 107, 55, 0.32);
+  transform: rotate(-18deg);
+  pointer-events: none;
+  user-select: none;
+}

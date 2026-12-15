@@ -1,0 +1,28 @@
+/* Conceptual SVG & Technical Diagram Helpers */
+
+.svg-blueprint-line {
+  stroke-dasharray: 420;
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.structural-layer-transition {
+  transition:
+    opacity 0.28s ease,
+    stroke 0.28s ease,
+    fill 0.28s ease,
+    filter 0.28s ease;
+}
+
+.engineering-dossier-sheet {
+  background-color: #FFFFFF;
+  border: 1px solid var(--technical-border);
+  box-shadow:
+    0 1px 2px rgba(16, 36, 58, 0.04),
+    0 12px 32px -12px rgba(16, 36, 58, 0.08);
+}
+
+.engineering-title-block {
+  border-top: 2px solid var(--eng-navy);
+  border-bottom: 1px solid var(--technical-border);
+}

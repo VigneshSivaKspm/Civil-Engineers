@@ -1,0 +1,138 @@
+export const ENGINEERING_DELIVERABLES = [
+  {
+    id: 'eng-01',
+    ref: 'ENG-01',
+    title: 'Structural Drawing Set',
+    description: 'Illustrative structural drawing documentation',
+    category: 'Structural Coordination',
+    sheetType: 'GA & Framing Concept Sheet',
+    revisionNote: 'DEMO-REV-01',
+    contents: [
+      'Conceptual column grid reference layout',
+      'Illustrative floor framing key plan',
+      'General notes placeholder framework',
+      'Architectural-structural coordination markers',
+    ],
+    disclaimer:
+      'Illustrative sample layout only. Actual construction drawings require project-specific engineering design and professional sign-off.',
+  },
+  {
+    id: 'eng-02',
+    ref: 'ENG-02',
+    title: 'Foundation Layout Concept',
+    description: 'Conceptual foundation system representation',
+    category: 'Substructure Interface',
+    sheetType: 'Substructure Concept Dossier',
+    revisionNote: 'DEMO-REV-01',
+    contents: [
+      'Conceptual column-to-foundation grid mapping',
+      'Site-level reference boundary indicators',
+      'Geotechnical input checklist placeholder',
+      'Plinth beam coordination outline',
+    ],
+    disclaimer:
+      'Conceptual foundation diagram only. Foundation type and geometry must be determined by qualified professionals after site investigation.',
+  },
+  {
+    id: 'eng-03',
+    ref: 'ENG-03',
+    title: 'Engineering Assessment Report',
+    description: 'Structured condition or technical review documentation',
+    category: 'Technical Advisory',
+    sheetType: 'Condition Review Template',
+    revisionNote: 'DEMO-REV-02',
+    contents: [
+      'Visual observation register format',
+      'Photographic location indexing layout',
+      'Preliminary structural distress classification key',
+      'Recommended further investigation framework',
+    ],
+    disclaimer:
+      'Sample report structure only. Does not constitute an engineering inspection finding or structural fitness certificate.',
+  },
+  {
+    id: 'eng-04',
+    ref: 'ENG-04',
+    title: 'Bill of Quantities',
+    description: 'Illustrative quantity and scope documentation',
+    category: 'Scope & Estimation',
+    sheetType: 'Schedule of Quantities Format',
+    revisionNote: 'DEMO-REV-01',
+    contents: [
+      'Work-package itemisation headings (Civil & Structural)',
+      'Unit-of-measurement classification structure',
+      'Drawing reference cross-index column',
+      'Scope boundary & exclusion notes',
+    ],
+    disclaimer:
+      'Demonstration BOQ structure only. No quantities, rates or project cost estimates are calculated or represented.',
+  },
+  {
+    id: 'eng-05',
+    ref: 'ENG-05',
+    title: 'Site Development Plan',
+    description: 'Conceptual site layout and infrastructure coordination',
+    category: 'Civil Infrastructure',
+    sheetType: 'Master Site Coordination Sheet',
+    revisionNote: 'DEMO-REV-01',
+    contents: [
+      'Access road & circulation concept lines',
+      'Indicative stormwater flow direction markers',
+      'Utility corridor separation zones',
+      'Existing boundary & setback references',
+    ],
+    disclaimer:
+      'Conceptual site plan representation only. Not intended for statutory submission or site grading execution.',
+  },
+  {
+    id: 'eng-06',
+    ref: 'ENG-06',
+    title: 'CAD Documentation',
+    description: 'Technical drawing presentation and coordination',
+    category: 'Digital Drafting',
+    sheetType: 'CAD Layer & Sheet Standard',
+    revisionNote: 'DEMO-REV-03',
+    contents: [
+      'Standardised discipline layer naming convention',
+      'Title block & revision control layout',
+      'Section cut & detail callout hierarchy',
+      'Drawing transmittal register format',
+    ],
+    disclaimer:
+      'Illustrative CAD documentation workflow sample only. Not an executable or licensable drawing template.',
+  },
+  {
+    id: 'eng-07',
+    ref: 'ENG-07',
+    title: 'BIM Coordination Model',
+    description: 'Illustrative digital building information model',
+    category: 'Digital Engineering',
+    sheetType: '3D Spatial Coordination Snapshot',
+    revisionNote: 'DEMO-REV-02',
+    contents: [
+      'Architectural-structural spatial alignment view',
+      'Service-zone clearance coordination notes',
+      'Conceptual element classification structure',
+      'Model review issue-tracking log',
+    ],
+    disclaimer:
+      'Conceptual visualisation sample only. Does not represent clash-checked construction models or verified BIM deliverables.',
+  },
+  {
+    id: 'eng-08',
+    ref: 'ENG-08',
+    title: 'Inspection Checklist',
+    description: 'Sample review and documentation framework',
+    category: 'Quality Framework',
+    sheetType: 'Stage-Wise Review Protocol',
+    revisionNote: 'DEMO-REV-01',
+    contents: [
+      'Pre-execution drawing verification checkpoints',
+      'Site observation sign-off sequence',
+      'Material & workmanship review placeholders',
+      'Non-conformance documentation log format',
+    ],
+    disclaimer:
+      'Sample checklist format for demonstration only. Site quality procedures must align with project specifications and qualified supervision.',
+  },
+];
